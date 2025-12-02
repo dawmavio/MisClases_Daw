@@ -1,0 +1,72 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding:0px;
+}
+form .container {
+    border-top: 2px solid #988d8d;
+    padding-top:15px;
+    height: 506px;
+}
+h1 {
+    font-weight:500;
+    border-left:none;
+    border-right:none;
+    margin:0px;
+    padding-top:14px;
+}
+
+form {
+    text-align: center;
+}
+.text-center{
+    text-align:center;
+}
+a, .aspNetLinkButton {
+    padding:0px 5px;
+}
+p_body {
+    margin-top: 15px;
+    height: 21px;
+}
+.form_empleados{
+    text-align:left;
+    height: 500px;
+    margin-top: 24px;
+}
+.form_prestaciones {
+    text-align: left;
+    height: 500px;
+    margin-top: 24px;
+}
+.form_input {
+    display: inline-block;
+    margin: 0px;
+}
+#rblSexEmp{
+    display:inline-block;
+    margin:0px;
+}
+.form_empleados .form_lbl {
+    display: inline-block;
+    margin-left: auto;
+    text-align: end;
+    width:18%;
+    height: 20px;
+}
+.form_prestaciones .form_lbl {
+    display: inline-block;
+    margin-left: auto;
+    text-align: end;
+    width: 18%;
+    height: 20px;
+}
+.w-10{
+    width:10%
+}
+.w-30 {
+    width: 30%
+}
+.w-50 {
+    width: 50%
+}

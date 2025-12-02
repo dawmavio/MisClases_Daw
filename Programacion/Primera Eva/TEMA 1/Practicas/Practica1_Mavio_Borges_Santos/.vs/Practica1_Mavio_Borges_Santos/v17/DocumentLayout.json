@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DAW\\Programacion\\Primera Eva\\TEMA1\\Practicas\\Practica1\\Practica1_Mavio_Borges_Santos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D67B18CB-19F9-4505-8DCA-EDCFD40CF99E}|Practica1_Mavio_Borges_Santos\\Practica1_Mavio_Borges_Santos.csproj|d:\\daw\\programacion\\primera eva\\tema1\\practicas\\practica1\\practica1_mavio_borges_santos\\practica1_mavio_borges_santos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D67B18CB-19F9-4505-8DCA-EDCFD40CF99E}|Practica1_Mavio_Borges_Santos\\Practica1_Mavio_Borges_Santos.csproj|solutionrelative:practica1_mavio_borges_santos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\DAW\\Programacion\\Primera Eva\\TEMA1\\Practicas\\Practica1\\Practica1_Mavio_Borges_Santos\\Practica1_Mavio_Borges_Santos\\Form1.cs",
+              "RelativeDocumentMoniker": "Practica1_Mavio_Borges_Santos\\Form1.cs",
+              "ToolTip": "D:\\DAW\\Programacion\\Primera Eva\\TEMA1\\Practicas\\Practica1\\Practica1_Mavio_Borges_Santos\\Practica1_Mavio_Borges_Santos\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Practica1_Mavio_Borges_Santos\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T19:23:53.503Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
